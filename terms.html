@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use — CleverEar</title>
+    <meta name="description" content="CleverEar Terms of Use. Read the terms and conditions for using the CleverEar macOS application.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cleverear.app/terms">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <style>
+        :root {
+            --blue: #2196F3;
+            --bg: #FBFBFD;
+            --bg-card: rgba(255, 255, 255, 0.72);
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --text-tertiary: #86868b;
+            --border: rgba(0, 0, 0, 0.06);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --bg-card: rgba(28, 28, 30, 0.72);
+                --text: #f5f5f7;
+                --text-secondary: #a1a1a6;
+                --text-tertiary: #6e6e73;
+                --border: rgba(255, 255, 255, 0.08);
+            }
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            background: rgba(251, 251, 253, 0.72);
+            border-bottom: 1px solid var(--border);
+        }
+        @media (prefers-color-scheme: dark) {
+            nav { background: rgba(0, 0, 0, 0.72); }
+        }
+        .nav-inner {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 32px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+        }
+        .nav-inner a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            font-size: 17px;
+        }
+        .nav-inner img { width: 32px; height: 32px; border-radius: 7px; }
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 32px 100px;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.8px;
+            margin-bottom: 8px;
+        }
+        .date {
+            font-size: 14px;
+            color: var(--text-tertiary);
+            margin-bottom: 48px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+            margin: 40px 0 12px;
+        }
+        p, li {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        ul { padding-left: 24px; }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text); }
+        a { color: var(--blue); }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 32px;
+            text-align: center;
+        }
+        footer a {
+            color: var(--text-tertiary);
+            text-decoration: none;
+            font-size: 13px;
+            margin: 0 12px;
+        }
+        footer a:hover { color: var(--text); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="/">
+            <img src="assets/icon.png" alt="CleverEar" width="32" height="32">
+            <span>CleverEar</span>
+        </a>
+    </div>
+</nav>
+
+<main>
+    <h1>Terms of Use</h1>
+    <p class="date">Effective date: March 31, 2025</p>
+
+    <p>These Terms of Use ("Terms") govern your use of CleverEar ("the App"), a macOS application developed by CleverEar ("we", "us", "our"). By downloading, installing, or using the App, you agree to these Terms.</p>
+
+    <h2>1. License</h2>
+    <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the App on macOS devices that you own or control, subject to these Terms and any applicable App Store terms.</p>
+
+    <h2>2. Requirements</h2>
+    <p>To use the App's core features, you need:</p>
+    <ul>
+        <li>A Mac running <strong>macOS 13 (Ventura)</strong> or later</li>
+        <li>An <strong>OpenAI API key</strong> with access to the Whisper and GPT-4o APIs</li>
+        <li>An active internet connection for API calls</li>
+    </ul>
+    <p>You are responsible for obtaining and maintaining your OpenAI API key and for all costs associated with OpenAI API usage. CleverEar does not charge for the App itself; all API costs are between you and OpenAI.</p>
+
+    <h2>3. Your Content</h2>
+    <p>You retain all rights to audio you record, import, or process through the App. We do not access, collect, or claim any rights to your content. All audio, transcripts, summaries, and other outputs are stored locally on your device.</p>
+    <p>You are responsible for ensuring you have the right to record any audio captured through the App. Many jurisdictions require consent from all parties being recorded. It is your responsibility to comply with all applicable laws regarding audio recording.</p>
+
+    <h2>4. Third-Party Services</h2>
+    <p>The App connects to OpenAI's API to provide transcription and summarization. Your use of OpenAI's services through the App is subject to:</p>
+    <ul>
+        <li><a href="https://openai.com/policies/terms-of-use" target="_blank" rel="noopener">OpenAI Terms of Use</a></li>
+        <li><a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI Privacy Policy</a></li>
+        <li><a href="https://openai.com/policies/usage-policies" target="_blank" rel="noopener">OpenAI Usage Policies</a></li>
+    </ul>
+    <p>We are not responsible for OpenAI's services, including their availability, accuracy, data handling, or any changes to their API or pricing.</p>
+
+    <h2>5. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+        <li>Use the App to record audio without proper consent or in violation of applicable laws</li>
+        <li>Use the App to process content that violates OpenAI's usage policies</li>
+        <li>Reverse engineer, decompile, or disassemble the App</li>
+        <li>Redistribute, sublicense, or resell the App</li>
+        <li>Use the App for any illegal purpose</li>
+    </ul>
+
+    <h2>6. Disclaimer of Warranties</h2>
+    <p>The App is provided <strong>"as is"</strong> and <strong>"as available"</strong> without warranties of any kind, either express or implied. We do not warrant that:</p>
+    <ul>
+        <li>The App will be error-free or uninterrupted</li>
+        <li>Transcriptions or summaries will be accurate or complete</li>
+        <li>The App will be compatible with future versions of macOS or the OpenAI API</li>
+    </ul>
+    <p>AI-generated transcriptions and summaries may contain errors. You should review all output before relying on it for important decisions.</p>
+
+    <h2>7. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, use, or goodwill, arising out of or in connection with your use of the App.</p>
+    <p>Our total liability for any claim arising from these Terms or your use of the App shall not exceed the amount you paid for the App (if any).</p>
+
+    <h2>8. Termination</h2>
+    <p>These Terms are effective until terminated. Your rights under these Terms will terminate automatically if you fail to comply with any of the Terms. Upon termination, you should cease all use of the App and delete it from your devices.</p>
+
+    <h2>9. Changes to Terms</h2>
+    <p>We may update these Terms from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated Terms.</p>
+
+    <h2>10. Governing Law</h2>
+    <p>These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which we operate, without regard to conflict of law principles.</p>
+
+    <h2>11. Contact</h2>
+    <p>If you have questions about these Terms, contact us at <a href="mailto:legal@cleverear.app">legal@cleverear.app</a>.</p>
+</main>
+
+<footer>
+    <a href="/">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+</footer>
+
+</body>
+</html>

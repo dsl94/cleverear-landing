@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — CleverEar</title>
+    <meta name="description" content="CleverEar Privacy Policy. We collect no data. Your recordings, transcripts, and API key stay on your device.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cleverear.app/privacy">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <style>
+        :root {
+            --blue: #2196F3;
+            --bg: #FBFBFD;
+            --bg-card: rgba(255, 255, 255, 0.72);
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --text-tertiary: #86868b;
+            --border: rgba(0, 0, 0, 0.06);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --bg-card: rgba(28, 28, 30, 0.72);
+                --text: #f5f5f7;
+                --text-secondary: #a1a1a6;
+                --text-tertiary: #6e6e73;
+                --border: rgba(255, 255, 255, 0.08);
+            }
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            background: rgba(251, 251, 253, 0.72);
+            border-bottom: 1px solid var(--border);
+        }
+        @media (prefers-color-scheme: dark) {
+            nav { background: rgba(0, 0, 0, 0.72); }
+        }
+        .nav-inner {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 32px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+        }
+        .nav-inner a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            font-size: 17px;
+        }
+        .nav-inner img { width: 32px; height: 32px; border-radius: 7px; }
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 32px 100px;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.8px;
+            margin-bottom: 8px;
+        }
+        .date {
+            font-size: 14px;
+            color: var(--text-tertiary);
+            margin-bottom: 48px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+            margin: 40px 0 12px;
+        }
+        p, li {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        ul { padding-left: 24px; }
+        li { margin-bottom: 8px; }
+        strong { color: var(--text); }
+        a { color: var(--blue); }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 32px;
+            text-align: center;
+        }
+        footer a {
+            color: var(--text-tertiary);
+            text-decoration: none;
+            font-size: 13px;
+            margin: 0 12px;
+        }
+        footer a:hover { color: var(--text); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="/">
+            <img src="assets/icon.png" alt="CleverEar" width="32" height="32">
+            <span>CleverEar</span>
+        </a>
+    </div>
+</nav>
+
+<main>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: March 31, 2025</p>
+
+    <p>CleverEar ("the App") is a macOS application developed by CleverEar ("we", "us", "our"). We are committed to protecting your privacy. This policy explains what data the App handles and how.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p><strong>We collect no personal data.</strong> CleverEar does not have servers, user accounts, analytics, crash reporting, or any form of telemetry. We do not know who you are, how you use the App, or what you record.</p>
+
+    <h2>2. Data Stored on Your Device</h2>
+    <p>The following data is created and stored <strong>locally on your Mac only</strong>:</p>
+    <ul>
+        <li><strong>Audio recordings</strong> — saved in your Application Support directory</li>
+        <li><strong>Transcripts and summaries</strong> — saved as local files alongside recordings</li>
+        <li><strong>OpenAI API key</strong> — stored in the macOS Keychain, encrypted by the operating system</li>
+        <li><strong>User preferences</strong> — default language and settings, stored in standard macOS UserDefaults</li>
+    </ul>
+    <p>None of this data is transmitted to us or any third party other than OpenAI as described below.</p>
+
+    <h2>3. Third-Party Services</h2>
+    <p>CleverEar connects directly to the <strong>OpenAI API</strong> to perform transcription (Whisper) and summarization (GPT-4o). When you process audio:</p>
+    <ul>
+        <li>Your audio file is uploaded directly to OpenAI's servers for transcription</li>
+        <li>The resulting transcript may be sent to OpenAI for summarization, if you choose that option</li>
+        <li>Your OpenAI API key is included in these requests for authentication</li>
+    </ul>
+    <p>OpenAI's use of your data is governed by <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a> and <a href="https://openai.com/policies/terms-of-use" target="_blank" rel="noopener">Terms of Use</a>. We encourage you to review those policies. CleverEar has no control over how OpenAI processes data sent through their API.</p>
+
+    <h2>4. API Key Security</h2>
+    <p>Your OpenAI API key is stored in the <strong>macOS Keychain</strong>, the same system-level encrypted vault used by Safari, Mail, and other Apple applications. The key is:</p>
+    <ul>
+        <li>Never stored in plain text on disk</li>
+        <li>Never transmitted to anyone other than OpenAI</li>
+        <li>Deletable at any time from the App's Settings</li>
+    </ul>
+
+    <h2>5. Audio Recording Permissions</h2>
+    <p>CleverEar requests access to:</p>
+    <ul>
+        <li><strong>Microphone</strong> — to record audio from your microphone. Granted through the standard macOS permission dialog.</li>
+        <li><strong>Screen Recording</strong> (optional) — required by macOS to capture system audio via ScreenCaptureKit. No screen content is captured; only the audio stream is used.</li>
+    </ul>
+    <p>You can revoke these permissions at any time in System Settings > Privacy & Security.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>CleverEar is not directed at children under 13. We do not knowingly collect any data from children.</p>
+
+    <h2>7. Data Retention</h2>
+    <p>Since all data is stored locally on your device, you have full control over retention. You can delete recordings, transcripts, and your API key at any time through the App or by removing the App's Application Support directory.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>9. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:privacy@cleverear.app">privacy@cleverear.app</a>.</p>
+</main>
+
+<footer>
+    <a href="/">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+</footer>
+
+</body>
+</html>
